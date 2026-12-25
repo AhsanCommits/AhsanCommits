@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ahsancommits.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahsancommits) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsancommits@gmail.com) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AhsanCommits)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahsancommits) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsancommits@gmail.com) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AhsanCommits)
 
 </div>
 
@@ -79,7 +79,6 @@ Most of my day-to-day work is in private company repositories, so the contributi
 📧 **Email:** ahsancommits@gmail.com  
 💼 **LinkedIn:** [linkedin.com/in/ahsancommits](https://linkedin.com/in/ahsancommits)  
 🐦 **X:** [x.com/AhsanCommits](https://x.com/AhsanCommits)  
-🌐 **Portfolio:** [ahsancommits.vercel.app](https://ahsancommits.vercel.app)  
 
 <div align="center">
 
