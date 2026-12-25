@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ahsancommits.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahsancommits) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsancommits@gmail.com) [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ahsancommits) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ahsancommits/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ahsancommits.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahsancommits) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsancommits@gmail.com) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AhsanCommits)
 
 </div>
 
@@ -16,12 +16,12 @@
 
 **Lead Engineer** in Lahore who brings AI into live products without breaking them. I joined **FiXiFi.Ai** (UK property maintenance) in 2025 as its first and only engineer, covering front end, back end, design and DevOps. Today, as **Head of MVP**, I lead three engineers in Lahore.
 
-- 🔀 **1,300+ merged pull requests** across 10+ repositories since 2025, and **250+ reviews** of my team's PRs
-- 🤖 **AI with safeguards:** features start behind a flag that's off by default; the model proposes, plain code validates, and the non-AI path keeps working if the AI fails (request triage, AI-written reports, record cleanup)
-- 🌉 **Legacy and new side by side:** I keep the production PHP platform running and act as the bridge to the new AI-first platform team
-- 🏗️ **New product:** I lead and build a property-certification product on Next.js 16, React 19, TypeScript and PostgreSQL, with row-level security keeping each agency's data apart
-- ⏪ **Small tools that save time:** a one-click rollback page took rollbacks from about 30 minutes to about a minute; secret-scanning gates on every repository
-- 🧰 I use AI coding assistants (Claude, Cursor) every day, and I own the testing, architecture and code review myself
+- **1,300+ merged pull requests** across 10+ repositories since 2025, and **250+ reviews** of my team's PRs
+- **AI with safeguards:** features start behind a flag that's off by default; the model proposes, plain code validates, and the non-AI path keeps working if the AI fails (request triage, AI-written reports, record cleanup)
+- **Legacy and new side by side:** I keep the production PHP platform running and act as the bridge to the new AI-first platform team
+- **New product:** I lead and build a property-certification product on Next.js 16, React 19, TypeScript and PostgreSQL, with row-level security keeping each agency's data apart
+- **Small tools that save time:** a one-click rollback page took rollbacks from about 30 minutes to about a minute; secret-scanning gates on every repository
+- I use AI coding assistants (Claude, Cursor) every day, and I own the testing, architecture and code review myself
 
 <br/>
 
@@ -85,6 +85,7 @@ Most of my day-to-day work is in private company repositories, so the stats belo
 
 📧 **Email:** ahsancommits@gmail.com  
 💼 **LinkedIn:** [linkedin.com/in/ahsancommits](https://linkedin.com/in/ahsancommits)  
+𝕏 **X:** [x.com/AhsanCommits](https://x.com/AhsanCommits)  
 🌐 **Portfolio:** [ahsancommits.vercel.app](https://ahsancommits.vercel.app)  
 
 <div align="center">
