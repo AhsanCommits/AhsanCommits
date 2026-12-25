@@ -56,20 +56,13 @@
 |---------|------------|--------------|------|
 | [**Loudship**](https://github.com/AhsanCommits/loudship) | Next.js, TypeScript, OpenAI/Anthropic SDKs | Turns merged PRs, releases and commits into LinkedIn post drafts. Bring your own key; nothing posts without you | Creator |
 
-Most of my day-to-day work is in private company repositories, so the stats below include private contributions.
+Most of my day-to-day work is in private company repositories, so the contribution stats below include private work.
 
 <br/>
 
 ---
 
 <h2 align="left">📈 GitHub Statistics</h2>
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ahsancommits&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahsancommits&layout=compact&langs_count=8&theme=radical&count_private=true&include_all_commits=true&hide_border=true"/>
-
-</div>
 
 <div align="center">
 
