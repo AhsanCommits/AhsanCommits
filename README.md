@@ -78,7 +78,7 @@ Most of my day-to-day work is in private company repositories, so the contributi
 
 📧 **Email:** ahsancommits@gmail.com  
 💼 **LinkedIn:** [linkedin.com/in/ahsancommits](https://linkedin.com/in/ahsancommits)  
-𝕏 **X:** [x.com/AhsanCommits](https://x.com/AhsanCommits)  
+🐦 **X:** [x.com/AhsanCommits](https://x.com/AhsanCommits)  
 🌐 **Portfolio:** [ahsancommits.vercel.app](https://ahsancommits.vercel.app)  
 
 <div align="center">
